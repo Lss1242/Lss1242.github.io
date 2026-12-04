@@ -31,15 +31,15 @@
     #     - Applied Stochastic Processes
     #     - Applied Probability
 
-- title: Employment
-  type: time_table
-  contents:
-    - title: Research Fellow
-      institution: Department of Statistics, University of Warwick, UK
-      year: 2025 - Present
-      description:
-        - "ERC Synergy project `OCEAN' (OnintelligenCE And Networks: Mathematical and Algorithmic Foundations for Multi-Agent Decision-Making) on Bayesian Statistics, Microeconomics, and Computer Science."
-        - "Supervisors: Professor Gareth Roberts, Professor Adam Johansen"
+# - title: Employment
+#   type: time_table
+#   contents:
+#     - title: Research Fellow
+#       institution: Department of Statistics, University of Warwick, UK
+#       year: 2025 - Present
+#       description:
+#         - "ERC Synergy project `OCEAN' (OnintelligenCE And Networks: Mathematical and Algorithmic Foundations for Multi-Agent Decision-Making) on Bayesian Statistics, Microeconomics, and Computer Science."
+#         - "Supervisors: Professor Gareth Roberts, Professor Adam Johansen"
 
 - title: Education
   type: time_table
@@ -71,6 +71,13 @@
 - title: Experience
   type: time_table
   contents:
+    - title: Research Assistant/Fellow
+      institution: Department of Statistics, University of Warwick, UK
+      year: 2025 - 2026
+      description:
+        - "ERC Synergy project `OCEAN' (OnintelligenCE And Networks: Mathematical and Algorithmic Foundations for Multi-Agent Decision-Making) on Bayesian Statistics, Microeconomics, and Computer Science."
+        - "Supervisors: Professor Gareth Roberts, Professor Adam Johansen"
+
     - title: Summer Intern - Business & Data Analysis
       institution: Tencent, Shenzhen, China
       year: 2021
@@ -78,12 +85,12 @@
         - Analysed advertising market performance and consumer targeting models
         - Collaborated with internal teams to deliver actionable insights for strategy
 
-    - title: Graduate Teaching Assistant
-      institution: University of Warwick, UK
-      year: 2025 - 2026
-      description:
-        - Assisted with teaching responsibilities, including lecturing, tutorial, and grading, for the following courses
-        - Stochastic Processes (2025/26)
+    # - title: Graduate Teaching Assistant
+    #   institution: University of Warwick, UK
+    #   year: 2025 - 2026
+    #   description:
+    #     - Assisted with teaching responsibilities, including lecturing, tutorial, and grading, for the following courses
+    #     - Stochastic Processes (2025/26)
 
     - title: Graduate Teaching Assistant
       institution: University of Birmingham, UK
